@@ -1,0 +1,33 @@
+{
+  "model": "hist_gradient_boosting",
+  "params": {
+    "learning_rate": 0.06,
+    "max_leaf_nodes": 15
+  },
+  "seed": 42,
+  "rows": {
+    "train": 4625,
+    "validation": 1968,
+    "test": 1872
+  },
+  "train": {
+    "rmse": 107.84219691323956,
+    "mae": 68.08693917212716,
+    "r2": 0.97228358099333
+  },
+  "validation": {
+    "rmse": 182.7632087727311,
+    "mae": 119.03058423374839,
+    "r2": 0.9216979180060881
+  },
+  "test": {
+    "rmse": 204.67208545326875,
+    "mae": 128.54021058173836,
+    "r2": 0.8878568953848585
+  },
+  "demand_levels": {
+    "low_below": 268.0,
+    "high_from": 864.0
+  },
+  "reload_max_difference": 0.0
+}

@@ -1,0 +1,12 @@
+> kubectl --context kind-bike-demand get pods,svc
+NAME                               READY   STATUS    RESTARTS   AGE
+pod/bike-demand-76bc7ff9f8-52mxj   1/1     Running   0          13s
+
+NAME                  TYPE        CLUSTER-IP    EXTERNAL-IP   PORT(S)   AGE
+service/bike-demand   ClusterIP   10.96.150.9   <none>        80/TCP    13s
+service/kubernetes    ClusterIP   10.96.0.1     <none>        443/TCP   33s
+
+> kubectl --context kind-bike-demand port-forward service/bike-demand 9696:80
+> python test_client.py http://127.0.0.1:9696
+GET /health -> {'status': 'ok', 'model': 'hist_gradient_boosting'}
+POST /predict -> {'predicted_rentals': 3013.6, 'demand_level': 'high'}

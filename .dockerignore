@@ -1,0 +1,5 @@
+*
+!requirements-api.txt
+!bike_demand.py
+!predict.py
+!models/bike_demand.joblib
